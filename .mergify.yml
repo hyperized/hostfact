@@ -12,6 +12,9 @@ pull_request_rules:
       - author=dependabot[bot]
       - check-success~=^test*
       - check-success=Composer audit
+      # check-success~= holds as soon as one matrix job passes
+      - "#check-failure=0"
+      - "#check-pending=0"
     actions:
       merge:
         method: merge
