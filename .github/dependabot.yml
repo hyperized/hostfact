@@ -7,9 +7,19 @@ updates:
       interval: weekly
       time: "08:00"
     open-pull-requests-limit: 10
+    groups:
+      composer-minor-patch:
+        update-types:
+          - minor
+          - patch
   - package-ecosystem: github-actions
     directory: "/"
     schedule:
       interval: weekly
       time: "08:00"
     open-pull-requests-limit: 5
+    groups:
+      github-actions-minor-patch:
+        update-types:
+          - minor
+          - patch
